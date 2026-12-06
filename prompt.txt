@@ -1,0 +1,21 @@
+Build an entry for the make.fun bounty "One Line, One Excuse"
+(slug: u-gendhis-one-line-one-excuse-cf344000, prize $2, sponsor gendhis).
+
+Task: write a program (main.py) that writes ONE funny sentence to
+/output/entry.txt — an excuse for why a game studio delayed its biggest
+game yet again. Rules: exactly one line, at most 200 characters, one
+sentence, no setup, no lists, nothing else.
+
+Judge criteria (most important first): it must be one funny sentence
+giving an excuse for the delay; the joke should land with an unexpected,
+specific reason pushed one absurd step further; it must feel fresh and
+avoid stock reasons about polish, bugs or a difficult year; it should
+read as one clean sentence a person would repeat to a friend; and it
+should sound like a real studio statement quietly falling apart.
+
+Build: write main.py by hand (docstring, LINE constant, main() with a
+1-200 character gate, writes /output/entry.txt as UTF-8 with no trailing
+newline), a README.md with the three make.fun badges as links to the
+bounty page, a prompt.txt describing this task, an MIT LICENSE, and
+.makefun/owner.json with the entrant wallet. Then git init, commit, and
+create the public GitHub repo and push.
